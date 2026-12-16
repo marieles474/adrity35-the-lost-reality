@@ -1,0 +1,17 @@
+{
+  "name": "adrity35-the-lost-reality",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "dependencies": {
+    "@fontsource/barlow": "^5.3.1",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/shrikhand": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "three": "^0.180.0"
+  }
+}
