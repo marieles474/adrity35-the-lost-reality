@@ -1,12 +1,16 @@
 # Adrity35 – The Lost Reality
 
+> gta de temu
+
 Videojuego 3D de acción y aventura para el navegador. Son las 3:35, el reloj no avanza y al final de tu calle hay Londres.
 
 Mundo semiabierto con cinco zonas, 6 capítulos de historia, 7 encargos, 4 jefes, 35 chapas escondidas, un coche que se conduce y 3 finales.
 
 ## Jugar
 
-Abre `index.html` en Chrome, Edge o Firefox. Es un solo archivo y funciona sin internet.
+**[Jugar en el navegador](https://marieles474.github.io/adrity35-the-lost-reality/)**
+
+O descárgalo y abre `index.html` en Chrome, Edge o Firefox. Es un solo archivo y funciona sin internet.
 
 ## Controles
 
